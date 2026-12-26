@@ -1,0 +1,9 @@
+.git
+target
+*.md
+gradle
+gradlew*
+build.gradle
+settings.gradle
+k8s
+docker-compose.yml
