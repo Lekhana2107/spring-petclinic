@@ -3,7 +3,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'develop', url: 'https://github.com/Lekhana2107/spring-petclinic.git'
+                checkout scm
             }
         }
         stage('Build') {
